@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频制作"
+  short_description: "用实拍混剪、双车对比、真截图、数据与代码动效剪出有节奏的知识视频"
+  default_prompt: "使用「视频制作」$evidence-video，把这个选题做成一段有真实出处、节奏鲜明、能回看修改的视频。"
